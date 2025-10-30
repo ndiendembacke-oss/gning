@@ -1,0 +1,165 @@
+/* ==== STYLE GLOBAL ==== */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  background-color: #f6f6f6;
+  color: #333;
+}
+
+.cv-container {
+  display: flex;
+  max-width: 1000px;
+  margin: 40px auto;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ==== COLONNE GAUCHE ==== */
+.left-column {
+  width: 35%;
+  background-color: #f4f4f4;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+.profile-photo {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.left-column h2 {
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #aaa;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.left-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.left-column li {
+  margin-bottom: 8px;
+}
+
+/* ==== COLONNE DROITE ==== */
+.right-column {
+  width: 65%;
+  padding: 30px 40px;
+  box-sizing: border-box;
+}
+
+header h1 {
+  font-size: 26px;
+  margin: 0;
+  color: #111;
+}
+
+header h3 {
+  font-size: 16px;
+  color: #666;
+  margin-top: 5px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ==== PROFIL ==== */
+.profile p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* ==== TITRES DE SECTIONS ==== */
+.right-column h2 {
+  font-size: 15px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #000;
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+/* ==== EXPÉRIENCE ==== */
+.exp-item {
+  margin-bottom: 15px;
+}
+
+.exp-item h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #000;
+}
+
+.exp-item p {
+  font-size: 13px;
+  color: #555;
+  margin: 3px 0 5px 0;
+}
+
+.exp-item ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.exp-item li {
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+/* ==== FORMATION & AUTRES ==== */
+.education ul, 
+.qualities ul {
+  list-style: none;
+  padding: 0;
+}
+
+.education li, 
+.qualities li {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 800px) {
+  .cv-container {
+    flex-direction: column;
+  }
+
+  .left-column, .right-column {
+    width: 100%;
+  }
+
+  .right-column {
+    padding: 20px;
+  }
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fff;
+  color: #000;
+}
+
+.container {
+  display: flex;
+}
+
+.left-column {
+  width: 40%;
+  padding: 20px;
+  background-color: #f2f2f2;
+}
+
+.right-column {
+  width: 60%;
+  padding: 20px;
+}
+
